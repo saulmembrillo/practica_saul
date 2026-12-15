@@ -1,0 +1,91 @@
+﻿fecha,linea,objetivo,fabricadas,correctas,retrabajo,rechazadas,min_planificados,min_parada,causa
+2026-11-01,Mecanizado,240,204,196,6,2,480,31,Falta de material
+2026-11-01,Montaje,210,173,171,1,1,480,71,Cambio de referencia
+2026-11-01,Verificación,180,133,129,3,1,480,75,Avería
+2026-11-02,Mecanizado,240,212,205,5,2,480,11,Avería
+2026-11-02,Montaje,210,190,181,6,3,480,28,Ajuste de máquina
+2026-11-02,Verificación,180,159,157,1,1,480,15,Cambio de referencia
+2026-11-03,Mecanizado,240,177,169,6,2,480,66,Cambio de referencia
+2026-11-03,Montaje,210,188,186,1,1,480,24,Avería
+2026-11-03,Verificación,180,161,152,6,3,480,29,Avería
+2026-11-04,Mecanizado,240,180,176,3,1,480,68,Cambio de referencia
+2026-11-04,Montaje,210,156,152,3,1,480,72,Cambio de referencia
+2026-11-04,Verificación,180,142,135,5,2,480,40,Avería
+2026-11-05,Mecanizado,240,211,204,5,2,480,25,Cambio de referencia
+2026-11-05,Montaje,210,175,166,6,3,480,35,Cambio de referencia
+2026-11-05,Verificación,180,146,141,4,1,480,47,Cambio de referencia
+2026-11-06,Mecanizado,240,213,204,6,3,480,50,Avería
+2026-11-06,Montaje,210,175,171,3,1,480,21,Cambio de referencia
+2026-11-06,Verificación,180,162,157,4,1,480,10,Ajuste de máquina
+2026-11-07,Mecanizado,240,186,180,4,2,480,83,Avería
+2026-11-07,Montaje,210,185,180,4,1,480,33,Falta de material
+2026-11-07,Verificación,180,153,151,1,1,480,54,Ajuste de máquina
+2026-11-08,Mecanizado,240,200,197,2,1,480,23,Ajuste de máquina
+2026-11-08,Montaje,210,164,160,3,1,480,64,Ajuste de máquina
+2026-11-08,Verificación,180,153,145,6,2,480,62,Avería
+2026-11-09,Mecanizado,240,196,188,6,2,480,54,Ajuste de máquina
+2026-11-09,Montaje,210,168,159,6,3,480,41,Cambio de referencia
+2026-11-09,Verificación,180,132,126,4,2,480,71,Falta de material
+2026-11-10,Mecanizado,240,185,176,6,3,480,47,Cambio de referencia
+2026-11-10,Montaje,210,196,191,4,1,480,18,Ajuste de máquina
+2026-11-10,Verificación,180,161,155,4,2,480,29,Falta de material
+2026-11-11,Mecanizado,240,223,215,6,2,480,27,Cambio de referencia
+2026-11-11,Montaje,210,201,198,2,1,480,13,Falta de material
+2026-11-11,Verificación,180,165,160,4,1,480,29,Cambio de referencia
+2026-11-12,Mecanizado,240,190,187,2,1,480,72,Falta de material
+2026-11-12,Montaje,210,183,175,6,2,480,27,Avería
+2026-11-12,Verificación,180,150,148,1,1,480,58,Avería
+2026-11-13,Mecanizado,240,204,198,4,2,480,43,Cambio de referencia
+2026-11-13,Montaje,210,181,177,3,1,480,42,Ajuste de máquina
+2026-11-13,Verificación,180,148,142,4,2,480,27,Ajuste de máquina
+2026-11-14,Mecanizado,240,219,214,4,1,480,13,Avería
+2026-11-14,Montaje,210,187,177,7,3,480,25,Falta de material
+2026-11-14,Verificación,180,145,138,5,2,480,60,Ajuste de máquina
+2026-11-15,Mecanizado,240,196,188,6,2,480,33,Avería
+2026-11-15,Montaje,210,173,169,3,1,480,74,Avería
+2026-11-15,Verificación,180,144,136,6,2,480,59,Ajuste de máquina
+2026-11-16,Mecanizado,240,195,190,4,1,480,39,Falta de material
+2026-11-16,Montaje,210,180,171,6,3,480,15,Falta de material
+2026-11-16,Verificación,180,147,142,4,1,480,74,Avería
+2026-11-17,Mecanizado,240,187,181,4,2,480,79,Falta de material
+2026-11-17,Montaje,210,158,154,3,1,480,76,Ajuste de máquina
+2026-11-17,Verificación,180,162,155,5,2,480,18,Ajuste de máquina
+2026-11-18,Mecanizado,240,183,178,4,1,480,55,Cambio de referencia
+2026-11-18,Montaje,210,194,189,4,1,480,23,Cambio de referencia
+2026-11-18,Verificación,180,143,135,6,2,480,74,Cambio de referencia
+2026-11-19,Mecanizado,240,189,181,6,2,480,70,Cambio de referencia
+2026-11-19,Montaje,210,178,168,7,3,480,19,Cambio de referencia
+2026-11-19,Verificación,180,154,150,3,1,480,15,Cambio de referencia
+2026-11-20,Mecanizado,240,190,181,6,3,480,64,Cambio de referencia
+2026-11-20,Montaje,210,172,167,4,1,480,51,Avería
+2026-11-20,Verificación,180,160,154,4,2,480,14,Ajuste de máquina
+2026-11-21,Mecanizado,240,194,190,3,1,480,67,Falta de material
+2026-11-21,Montaje,210,176,170,4,2,480,41,Falta de material
+2026-11-21,Verificación,180,153,151,1,1,480,58,Avería
+2026-11-22,Mecanizado,240,201,192,6,3,480,30,Cambio de referencia
+2026-11-22,Montaje,210,171,162,6,3,480,28,Falta de material
+2026-11-22,Verificación,180,151,145,4,2,480,58,Avería
+2026-11-23,Mecanizado,240,213,202,8,3,480,31,Falta de material
+2026-11-23,Montaje,210,174,169,4,1,480,57,Falta de material
+2026-11-23,Verificación,180,170,163,5,2,480,20,Falta de material
+2026-11-24,Mecanizado,240,220,212,6,2,480,29,Ajuste de máquina
+2026-11-24,Montaje,210,181,172,6,3,480,45,Cambio de referencia
+2026-11-24,Verificación,180,140,135,4,1,480,69,Falta de material
+2026-11-25,Mecanizado,240,211,205,4,2,480,32,Avería
+2026-11-25,Montaje,210,192,183,6,3,480,34,Falta de material
+2026-11-25,Verificación,180,135,130,4,1,480,57,Avería
+2026-11-26,Mecanizado,240,196,191,4,1,480,60,Ajuste de máquina
+2026-11-26,Montaje,210,202,191,8,3,480,10,Falta de material
+2026-11-26,Verificación,180,153,151,1,1,480,34,Falta de material
+2026-11-27,Mecanizado,240,195,191,3,1,480,31,Cambio de referencia
+2026-11-27,Montaje,210,171,163,6,2,480,77,Cambio de referencia
+2026-11-27,Verificación,180,153,146,5,2,480,61,Cambio de referencia
+2026-11-28,Mecanizado,240,220,208,8,4,480,12,Cambio de referencia
+2026-11-28,Montaje,210,170,164,4,2,480,34,Cambio de referencia
+2026-11-28,Verificación,180,145,141,3,1,480,70,Ajuste de máquina
+2026-11-29,Mecanizado,240,190,181,6,3,480,44,Avería
+2026-11-29,Montaje,210,190,180,7,3,480,19,Avería
+2026-11-29,Verificación,180,151,145,4,2,480,34,Ajuste de máquina
+2026-11-30,Mecanizado,240,217,207,7,3,480,14,Cambio de referencia
+2026-11-30,Montaje,210,168,160,6,2,480,30,Falta de material
+2026-11-30,Verificación,180,133,126,5,2,480,78,Ajuste de máquina
